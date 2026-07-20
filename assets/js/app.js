@@ -1,4 +1,4 @@
-/* Court & Coast — interactions
+/* Ball Knowledge — interactions
    - theme toggle (persisted)
    - product card rendering from window.PRODUCTS
    - per-card image carousel (arrows / dots / counter / swipe / keyboard)
@@ -18,7 +18,7 @@
       var cur = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
       var next = cur === "dark" ? "light" : "dark";
       document.documentElement.setAttribute("data-theme", next);
-      try { localStorage.setItem("cc-theme", next); } catch (e) {}
+      try { localStorage.setItem("bk-theme", next); } catch (e) {}
       toggle.setAttribute("aria-pressed", String(next === "dark"));
     });
   }
@@ -157,6 +157,20 @@
       tag.className = "p-tag";
       tag.textContent = p.tagline;
       body.appendChild(tag);
+    }
+
+    if (p.price) {
+      var priceRow = document.createElement("div");
+      priceRow.className = "p-pricerow";
+      var price = document.createElement("span");
+      price.className = "p-price";
+      price.textContent = p.price;
+      var priceNote = document.createElement("span");
+      priceNote.className = "p-price-note";
+      priceNote.textContent = "at time of writing";
+      priceRow.appendChild(price);
+      priceRow.appendChild(priceNote);
+      body.appendChild(priceRow);
     }
 
     var buy = document.createElement("a");

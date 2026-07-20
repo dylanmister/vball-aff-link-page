@@ -1,4 +1,5 @@
 /* Auto-generated product data. Affiliate URLs preserved exactly as provided.
+   Prices captured at time of writing and may change — check Amazon for the latest.
    As an Amazon Associate the site owner earns from qualifying purchases. */
 window.PRODUCTS = [
   {
@@ -6,6 +7,7 @@ window.PRODUCTS = [
     "name": "LEZER Resistance Bands Set",
     "category": "Training",
     "tagline": "Build the explosive power behind a bigger jump and swing.",
+    "price": "$7.98",
     "url": "https://amzn.to/4fxqJ2W",
     "images": [
       "https://m.media-amazon.com/images/I/412wVV7eI7L._AC_SL640_.jpg",
@@ -21,6 +23,7 @@ window.PRODUCTS = [
     "name": "NORBASE Wooden Slant Board",
     "category": "Recovery",
     "tagline": "Loosen tight calves and ankles so you jump higher and land safer.",
+    "price": "$27.99",
     "url": "https://amzn.to/4faDy47",
     "images": [
       "https://m.media-amazon.com/images/I/81Zr-pWfzFL._AC_SL640_.jpg",
@@ -36,6 +39,7 @@ window.PRODUCTS = [
     "name": "BROTOU XL Mesh Ball Bag",
     "category": "Gear Bags",
     "tagline": "Haul the whole team’s balls to the court, hands free.",
+    "price": "$15.99",
     "url": "https://amzn.to/4pwy1s8",
     "images": [
       "https://m.media-amazon.com/images/I/81M2cKDhw1L._AC_SL640_.jpg",
@@ -53,6 +57,7 @@ window.PRODUCTS = [
     "name": "Bauerfeind GenuTrain Knee Brace",
     "category": "Support",
     "tagline": "Targeted, breathable knee support for pain-free play.",
+    "price": "$99.69",
     "url": "https://amzn.to/4wPH89N",
     "images": [
       "https://m.media-amazon.com/images/I/71oCERS3MxL._AC_SL640_.jpg",
@@ -70,6 +75,7 @@ window.PRODUCTS = [
     "name": "Mikasa V200W Match Volleyball",
     "category": "Indoor Balls",
     "tagline": "The FIVB-level indoor game ball with a true, soft touch.",
+    "price": "$63.70",
     "url": "https://amzn.to/4hrOfAC",
     "images": [
       "https://m.media-amazon.com/images/I/61UW9QbxA8L._AC_SL640_.jpg",
@@ -84,6 +90,7 @@ window.PRODUCTS = [
     "name": "Santa Cruz Electrolyte Mix",
     "category": "Hydration",
     "tagline": "Sugar-free cherry-limeade hydration for marathon match days.",
+    "price": "$29.99",
     "url": "https://amzn.to/4fcoe7b",
     "images": [
       "https://m.media-amazon.com/images/I/71rB-YQWNkL._AC_SL640_.jpg",
@@ -101,6 +108,7 @@ window.PRODUCTS = [
     "name": "LMNT Zero-Sugar Electrolytes",
     "category": "Hydration",
     "tagline": "Cramp-fighting electrolytes with zero sugar, zero junk.",
+    "price": "$45.00",
     "url": "https://amzn.to/4pAbIC4",
     "images": [
       "https://m.media-amazon.com/images/I/71k33txcIsL._AC_SL640_.jpg",
@@ -116,6 +124,7 @@ window.PRODUCTS = [
     "name": "Wilson AVP Game Volleyball",
     "category": "Beach Balls",
     "tagline": "Pro-tour beach ball built for sand, sun, and big swings.",
+    "price": "$99.95",
     "url": "https://amzn.to/4pyorVJ",
     "images": [
       "https://m.media-amazon.com/images/I/81Qu7KMlRQL._AC_SL640_.jpg",
@@ -133,6 +142,7 @@ window.PRODUCTS = [
     "name": "Park & Sun Spectrum Classic Net System",
     "category": "Nets & Systems",
     "tagline": "Tournament-ready net you can pitch on any beach or backyard.",
+    "price": "$289.99",
     "url": "https://amzn.to/4fokYEx",
     "images": [
       "https://m.media-amazon.com/images/I/81s1ewPrz1L._AC_SL640_.jpg",
@@ -149,6 +159,7 @@ window.PRODUCTS = [
     "name": "ETENWOLF P300 Electric Ball Pump",
     "category": "Accessories",
     "tagline": "Perfect game-day pressure in seconds — cordless and rechargeable.",
+    "price": "$24.99",
     "url": "https://amzn.to/4wdxPAs",
     "images": [
       "https://m.media-amazon.com/images/I/61GeyG8qm7L._AC_SL640_.jpg",
@@ -159,6 +170,57 @@ window.PRODUCTS = [
       "https://m.media-amazon.com/images/I/61BE5OK-pZL._AC_SL640_.jpg",
       "https://m.media-amazon.com/images/I/71K2eTEHh5L._AC_SL640_.jpg",
       "https://m.media-amazon.com/images/I/61JWXhv3WjL._AC_SL640_.jpg"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Mikasa Beach Pro BV550C",
+    "category": "Beach Balls",
+    "tagline": "The Olympic-level beach game ball, dimpled for control in the wind.",
+    "price": "$72.69",
+    "url": "https://amzn.to/4b5TX7A",
+    "images": [
+      "https://m.media-amazon.com/images/I/61BhSgd9gIL._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/61p7r7-ntNL._AC_._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/61C2q+lv-oL._AC_._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/611h8QBuueL._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/61w3nO4rAaL._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/617q3Mrg6SL._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/61IHSpYEEeL._AC_SL640_.jpg"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Hyperice Normatec 3 Recovery System",
+    "category": "Recovery",
+    "tagline": "Pro compression boots that flush tired legs between sessions.",
+    "price": "$899.00",
+    "url": "https://amzn.to/4b4g2TY",
+    "images": [
+      "https://m.media-amazon.com/images/I/61HxgzT2wfL._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/71KJvniX3SL._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/612hDBnKi8L._AC_._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/61s4Q5Zg2BL._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/71qQkolA2VL._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/71yt09b-N8L._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/717nrjBt4TL._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/51VfTBy-SpL._AC_._AC_SL640_.jpg"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "McDavid Patella Knee Strap",
+    "category": "Support",
+    "tagline": "Targeted patella strap that calms jumper’s knee on the court.",
+    "price": "$13.19",
+    "url": "https://amzn.to/4yqsgjH",
+    "images": [
+      "https://m.media-amazon.com/images/I/71pY-nZEs5L._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/81VOV-7UhzL._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/81MGDRgbbeL._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/81hDydPQQ8L._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/71pgHeSNUAL._AC_SL640_.jpg",
+      "https://m.media-amazon.com/images/I/71VpYsbJYBL._AC_SL640_.jpg"
     ]
   }
 ];

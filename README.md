@@ -1,4 +1,4 @@
-# Court & Coast 🏐
+# Ball Knowledge 🏐
 
 A sleek affiliate storefront for volleyball gear — built for **beach and indoor** players alike.
 Hand-picked balls, nets, recovery, hydration and accessories, each linking straight to Amazon.
