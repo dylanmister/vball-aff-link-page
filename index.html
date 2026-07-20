@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Court &amp; Coast — Volleyball Gear for Beach &amp; Indoor Players</title>
+  <meta name="description" content="A hand-picked lineup of volleyball gear for beach and indoor players — game balls, nets, recovery, hydration and more. Shop trusted brands like Mikasa, Wilson and LMNT." />
+  <meta name="theme-color" content="#0ea5b7" />
+  <meta name="color-scheme" content="light dark" />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Court &amp; Coast — Volleyball Gear for Beach &amp; Indoor" />
+  <meta property="og:description" content="Hand-picked balls, nets, recovery and hydration gear for every side-out. Beach and indoor, all in one place." />
+  <meta property="og:image" content="assets/img/hero.jpg" />
+  <meta property="og:image:alt" content="Beach volleyball player bumping the ball under a bright sky" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/img/favicon.svg" />
+
+  <!-- Fonts: rounded + friendly -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://m.media-amazon.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <!-- Set theme before paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('cc-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Decorative background blobs -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="blob blob--ocean"></span>
+    <span class="blob blob--sun"></span>
+    <span class="blob blob--sand"></span>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="top">
+    <div class="wrap header__inner">
+      <a class="brand" href="#top" aria-label="Court and Coast home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 100 100" width="34" height="34">
+            <defs>
+              <linearGradient id="ballGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffd15c" />
+                <stop offset="0.5" stop-color="#ff7a3d" />
+                <stop offset="1" stop-color="#0ea5b7" />
+              </linearGradient>
+            </defs>
+            <circle cx="50" cy="50" r="46" fill="url(#ballGrad)" />
+            <g fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" opacity="0.95">
+              <path d="M50 5 C42 30 42 70 50 95" />
+              <path d="M15 22 C40 40 62 46 92 40" />
+              <path d="M12 63 C40 58 66 66 86 84" />
+            </g>
+          </svg>
+        </span>
+        <span class="brand__name">Court<span class="brand__amp">&amp;</span>Coast</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#products">The Lineup</a>
+        <a href="#surfaces">Beach &amp; Indoor</a>
+        <a href="#about">Why Us</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle light / dark">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="1.5" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22.5"/><line x1="1.5" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22.5" y2="12"/><line x1="4.2" y1="4.2" x2="6" y2="6"/><line x1="18" y1="18" x2="19.8" y2="19.8"/><line x1="4.2" y1="19.8" x2="6" y2="18"/><line x1="18" y1="6" x2="19.8" y2="4.2"/></g></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <a href="#products" class="btn btn--primary btn--sm nav__shop">Shop Gear</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__media">
+        <img src="assets/img/hero.jpg" alt="Beach volleyball player passing the ball with the sun flaring behind the net" fetchpriority="high" />
+        <div class="hero__scrim"></div>
+      </div>
+      <div class="wrap hero__content">
+        <p class="hero__eyebrow reveal">Beach &amp; Indoor Volleyball Gear</p>
+        <h1 class="hero__title reveal">Own the sand.<br /><span class="txt-grad">Rule the court.</span></h1>
+        <p class="hero__sub reveal">A player-curated lineup of the balls, nets, recovery and hydration gear that wins long rallies — whatever surface you play on.</p>
+        <div class="hero__cta reveal">
+          <a href="#products" class="btn btn--primary btn--lg">Shop the Lineup</a>
+          <a href="#surfaces" class="btn btn--ghost btn--lg">Beach or indoor? Both.</a>
+        </div>
+        <ul class="hero__stats reveal" aria-label="Highlights">
+          <li><strong>10</strong> hand-picked essentials</li>
+          <li><strong>2</strong> surfaces, one kit</li>
+          <li><strong>Pro</strong> brands players trust</li>
+        </ul>
+      </div>
+      <a href="#products" class="hero__scroll" aria-label="Scroll to products">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== Value strip ===== -->
+    <section class="valuestrip" aria-label="What we're about">
+      <div class="wrap valuestrip__inner">
+        <div class="value"><span class="value__ico">🏐</span><div><b>Curated by players</b><small>Only gear we'd actually bag up</small></div></div>
+        <div class="value"><span class="value__ico">🌊</span><div><b>Beach &amp; indoor</b><small>Sand courts to hardwood</small></div></div>
+        <div class="value"><span class="value__ico">⚡</span><div><b>Trusted brands</b><small>Mikasa, Wilson, LMNT &amp; more</small></div></div>
+        <div class="value"><span class="value__ico">🛒</span><div><b>Ships via Amazon</b><small>Fast, familiar checkout</small></div></div>
+      </div>
+    </section>
+
+    <!-- ===== Products ===== -->
+    <section class="products" id="products">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">The Lineup</p>
+          <h2 class="section-title">Featured gear for every side-out</h2>
+          <p class="section-desc">Tap through the photos on each card, then hit <b>Shop Now</b> to grab it on Amazon. Prices and availability are shown live on Amazon.</p>
+        </header>
+
+        <div class="product-grid" id="productGrid" aria-live="polite">
+          <!-- Product cards injected by app.js -->
+        </div>
+
+        <noscript>
+          <p class="noscript-note">Turn on JavaScript to browse the product photo galleries. You can still shop every item on Amazon using the links on this page.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ===== Surfaces band ===== -->
+    <section class="surfaces" id="surfaces">
+      <div class="wrap">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow">One kit, two worlds</p>
+          <h2 class="section-title">Built for every surface</h2>
+          <p class="section-desc">Whether you're diving in the sand or swinging on the hardwood, we've got the gear to keep you playing your best.</p>
+        </header>
+        <div class="surfaces__grid">
+          <article class="surface-card reveal">
+            <div class="surface-card__media"><img src="assets/img/band-beach.jpg" alt="Four friends smiling at a beach volleyball net" loading="lazy" /></div>
+            <div class="surface-card__body">
+              <h3>Beach</h3>
+              <p>Sun, sand and big swings. Grab a tour-grade ball, a portable net and the electrolytes to outlast the heat.</p>
+              <a href="#products" class="link-arrow">Shop beach gear →</a>
+            </div>
+          </article>
+          <article class="surface-card reveal">
+            <div class="surface-card__media"><img src="assets/img/band-indoor.jpg" alt="Indoor volleyball player leaping to spike the ball" loading="lazy" /></div>
+            <div class="surface-card__body">
+              <h3>Indoor</h3>
+              <p>Hardwood, high tempo, hard hits. Dial in your touch with a match ball and protect your knees for every dig.</p>
+              <a href="#products" class="link-arrow">Shop indoor gear →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About / Why us ===== -->
+    <section class="about" id="about">
+      <div class="wrap about__inner">
+        <div class="about__text reveal">
+          <p class="eyebrow">Why Court &amp; Coast</p>
+          <h2 class="section-title">Less scrolling. More playing.</h2>
+          <p>There's a lot of volleyball gear out there — and a lot of it isn't worth your money. We cut through it. Every item here earned its spot because it holds up on the sand, on the court, and in the bag between sessions.</p>
+          <ul class="ticks">
+            <li>Game balls trusted at the highest levels of play</li>
+            <li>Recovery &amp; support to keep you in the rotation</li>
+            <li>Hydration that fights fourth-set cramps</li>
+            <li>Nets, bags &amp; pumps that make game day easy</li>
+          </ul>
+          <a href="#products" class="btn btn--primary">Browse the lineup</a>
+        </div>
+        <div class="about__media reveal">
+          <img src="assets/img/accent-indoor.jpg" alt="Indoor volleyball attacker rising above the net for a spike" loading="lazy" />
+          <div class="about__badge"><span>🏐</span> Beach &amp; Indoor</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Sunset CTA ===== -->
+    <section class="cta">
+      <div class="cta__media"><img src="assets/img/cta-sunset.jpg" alt="Beach volleyball net at golden hour with the ocean behind it" loading="lazy" /><div class="cta__scrim"></div></div>
+      <div class="wrap cta__content reveal">
+        <h2>Ready to gear up?</h2>
+        <p>Your next ace starts with the right kit. Grab yours and get back on the court.</p>
+        <a href="#products" class="btn btn--primary btn--lg">Shop the Lineup</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer" id="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="#top" aria-label="Court and Coast home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 100 100" width="30" height="30">
+              <circle cx="50" cy="50" r="46" fill="url(#ballGrad)" />
+              <g fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" opacity="0.95">
+                <path d="M50 5 C42 30 42 70 50 95" />
+                <path d="M15 22 C40 40 62 46 92 40" />
+                <path d="M12 63 C40 58 66 66 86 84" />
+              </g>
+            </svg>
+          </span>
+          <span class="brand__name">Court<span class="brand__amp">&amp;</span>Coast</span>
+        </a>
+        <p class="footer__tag">Gear for every court and coast. Play more, search less.</p>
+      </div>
+
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#products">The Lineup</a>
+        <a href="#surfaces">Beach &amp; Indoor</a>
+        <a href="#about">Why Us</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+
+    <div class="wrap footer__legal">
+      <p class="disclosure"><strong>Affiliate disclosure:</strong> As an Amazon Associate, Court &amp; Coast earns from qualifying purchases. Product links are affiliate links — you pay the same price, and we may earn a small commission that keeps the lights on. Prices and availability are shown live on Amazon and may change.</p>
+      <p class="copyright">© <span id="year">2026</span> Court &amp; Coast. Not affiliated with or endorsed by any brand shown. Action photography via Pexels.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
